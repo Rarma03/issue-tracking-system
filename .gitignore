@@ -1,0 +1,30 @@
+# Maven / Java
+/target/
+**/target/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+
+# Logs
+/logs/
+*.log
+
+# Generated sources
+/generated-sources/
+/generated-test-sources/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.settings/
+.vscode/
+.vscode
+Loadbalancing_Test_Services
+/logs
+/logs/*
