@@ -1,0 +1,222 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape \href{https://portfolio-raj-verma.vercel.app/}{Raj Verma}} \\ \vspace{1pt}
+    \small  +91 626-009-3303 $|$ \href{mailto:x@x.com}{\underline{raj0701verma@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/rajverma7/}{\underline{Linkedin}} $|$
+    \href{https://www.youtube.com/channel/UCcqGtcYqIh7OpByJ4rTqnfg}{\underline{Youtube}} $|$
+    \href{https://github.com/Rarma03}{\underline{Github}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Shri G.S. Institute of Tech \& Science, Indore}{8.01 Cgpa}
+      {Bachelor of Technology in Information and Technology}{Sept. 2021 -- May 2025}
+    % \resumeSubheading
+      % {Kendriya Vidhalaya No.1, Indore}{ 83.4.\%}
+      % {12th}{ Aug. 2018 – May 2020}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+          
+      \resumeProjectHeading
+          {\textbf{GS Campus-Connect} $|$ \emph{React, Node.js, Express, MongoDB, Tailwind CSS, AWS S3 } $|$ \href{https://gs-campus-connect.vercel.app/}{Live}}{}
+          \resumeItemListStart
+            \resumeItem{Architected and deployed a full-stack MERN application to centralize academic resources, community discussions, campus event listings, flatmate/room board, and social fundraising initiatives}
+            \resumeItem{Integrated Multer with AWS S3 for secure, scalable image uploads and storage, while leveraging MongoDB Atlas for all user profiles, posts, and metadata management}
+            \resumeItem{Developed a virtual library module enabling users to upload, read, and bookmark PYQs, notes, and study materials to streamline academic access}
+            \resumeItem{Built an "Interview Experiences \& Job Listings" section allowing alumni and faculty to share insights and opportunities, fostering career guidance and community engagement}
+          \resumeItemListEnd
+          
+      % \resumeProjectHeading
+      %     {\textbf{GS Resume-X} $|$ \emph{MongoDB, React, Node.js, Express, Tailwind CSS, Docx }}{}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a web application to automatically format user data into an institute-prescribed resume template, streamlining the resume creation process}
+      %       \resumeItem{Achieved 100\% efficiency in the resume-building process by automating the editing of Word documents, removing the need for manual adjustments}
+      %       \resumeItem{Implemented cloud-based data storage for seamless automatic saving and loading of user data upon login, eliminating the need for manual interventions}
+      %     \resumeItemListEnd
+          
+      \resumeProjectHeading
+    {\textbf{ITS - Issue Tracking System} $|$ \emph{Spring Boot, Java 17, Spring Cloud, AWS (EC2, RDS, CodeBuild), Docker, MySQL}}{}
+    \resumeItemListStart
+        \resumeItem{Architected a microservices-based Issue Tracker System comprising 5 services (API Gateway, Eureka Registry, User, Issue, Project) with Netflix Eureka service discovery and Spring Cloud Gateway load balancing}
+        \resumeItem{Developed RESTful APIs for Agile project management with role-based access control, BCrypt encryption, and inter-service authorization via OpenFeign, supporting issue tracking and sprint planning across 3 independent MySQL databases on AWS RDS}
+        \resumeItem{Containerized microservices with Docker, automated CI/CD pipelines using AWS CodeBuild, and documented APIs with Swagger/OpenAPI, enabling scalable deployments to AWS EC2}
+    \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Real-Time Search Suggestion CLI Tool} $|$ \emph{C++, Data Structures}}{}
+          \resumeItemListStart
+            \resumeItem{Built a C++ terminal application using Trie to provide live keyword suggestions as the user types}
+            \resumeItem{Integrated system-level input handling (\_kbhit,\_getch) and file-based persistence to simulate intelligent search like e-commerce platforms}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+
+%-----------Awards And Achievements-----------
+\section{Awards And Achievements}
+    \resumeItemListStart
+        \resumeItem{Total of \textbf{1000+} DSA problems solved on Leetcode and other coding platforms}
+        \resumeItem{College rank \textbf{4} and \textbf{AIR 2890} in CodeKaze by Coding Ninja 2023}
+        \resumeItem{Global rank \textbf{80} in Codechef Start126C among \textbf{20,000+} participants (3* -- max. 1700)}
+        % [\href{https://www.codechef.com/users/rajverma_07}{\textbf{rajverma\_07}}
+        \resumeItem{Global rank \textbf{2797} in Codeforces Round 993 among \textbf{36,000+} participants [\href{https://codeforces.com/profile/Rarma}{\textbf{Rarma}} (Specialist -- max. 1435)]}
+        \resumeItem{Global rank \textbf{990} in Leetcode Biweekly Contest among \textbf{35,000+} participants [\href{https://leetcode.com/u/Rarma/}{\textbf{Rarma}} (Knight -- max. 1954)]}
+        \resumeItem{Flipkart Grid 2023 Level 1 Qualified}
+        \resumeItem{Kakushin 8.0 2024 in \textbf{top 54} teams among \textbf{347} teams that qualified for Level 1}
+        \resumeItem{DSA Technical Educator on \href{https://www.youtube.com/channel/UCcqGtcYqIh7OpByJ4rTqnfg}{YouTube} (\textbf{1K+} subscribers)}
+     \resumeItemListEnd
+  
+
+%-----------Position Of Responsibility-----------
+\section{Position Of Responsibility}
+  \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Placement Manager TnP Cell} $|$ \emph{Feb, 2022 -- April, 2025}}{}
+          \resumeItemListStart
+            \resumeItem{Organized on-campus drives by coordinating with HRs to secure job and internship opportunities. Managed student placements, overseeing recruitment, sessions, and tests for a smooth selection process}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Head of Design \# include Club} $|$ \emph{Oct, 2022 -- Feb, 2025}}{}
+          \resumeItemListStart
+            \resumeItem{Led 5+ tech events, boosting club participation by 30\%. Designed 100+ graphics to enhance brand identity. Assisted members with technical queries, fostering growth in coding}
+          \resumeItemListEnd          
+          
+    \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Relevant Course}{: Object Oriented Programming, Database Management System, Operating System} \\
+     \textbf{Languages}{: C++, Java, Python, JavaScript} \\
+     \textbf{Frontend}{: React, HTML, CSS, Tailwind CSS} \\
+     \textbf{Backend \& Databases}{: Node.js, Express, Spring Boot, Spring Cloud, MongoDB, MySQL} \\
+     \textbf{DevOps \& Cloud}{: AWS (EC2, RDS, S3, CodeBuild), Docker, Git/GitHub, CI/CD} \\
+     \textbf{Tools}{: VS Code, Figma, Adobe Illustrator, Premiere Pro, Canva, Whimsical}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
